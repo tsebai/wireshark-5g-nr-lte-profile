@@ -4,6 +4,10 @@ Ready-to-use **Wireshark 4.x configuration profile** (`colorfilters`, `dfilters`
 
 Works out of the box on **standard Wireshark 4.x** (tested on Wireshark `4.6.10`) with **zero custom C plugins or DLLs**, whether your traces come from a rooted Qualcomm Snapdragon phone, `SCAT`, `srsRAN`, `OpenAirInterface`, `Open5GS`, or `free5GC`.
 
+![Wireshark 4.x 5G NR Standalone Registration with 5G-NR-LTE-Field Profile](screenshots/01-wireshark-5g-sa-registration-profile.png)
+
+![Wireshark 4.x 5G NSA EN-DC SCG Addition and NR RRC Reconfiguration](screenshots/02-wireshark-5g-nsa-endc-reconfig-profile.png)
+
 ```text
 $ tshark -r traces/02_5g_nsa_endc_scg_addition_lte_nr_rrc.pcapng
     1   0.000000     10.0.0.2 -> 10.0.0.1     LTE RRC DL_DCCH 158 RRCConnectionReconfiguration
