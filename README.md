@@ -107,7 +107,7 @@ These `.pcapng` traces were exported directly from **HiCellTek Monitor** ([Googl
 * **5G NR / LTE Layer 3 & PCAPNG Field Comparison Guides (10 Languages)** :
   * [English](https://hicelltek.com/en/network-signal-guru-alternative/?utm_source=github&utm_medium=repo&utm_campaign=github_wireshark)
   * [Français](https://hicelltek.com/alternative-network-signal-guru/?utm_source=github&utm_medium=repo&utm_campaign=github_wireshark)
-  * [日本語](https://hicelltek.com/ja/network-signal-guru-alternative-5g/?utm_source=github&utm_medium=repo&utm_campaign=github_wireshark)
+  * [日本語](https://hicelltek.com/ja/network-signal-guru-alternative-5g/?utm_source=github&utm_medium=repo&utm_campaign=github_wireshark) ([ローカル5G n79 屋内ウォークテスト・竣工検査ガイド](https://hicelltek.com/ja/local-5g-n79-indoor-walk-test-alternative/?utm_source=github&utm_medium=repo&utm_campaign=github_wireshark))
   * [繁體中文 (台灣)](https://hicelltek.com/zh-tw/network-signal-guru-alternative-5g/?utm_source=github&utm_medium=repo&utm_campaign=github_wireshark)
   * [한국어](https://hicelltek.com/ko/network-signal-guru-alternative-5g/?utm_source=github&utm_medium=repo&utm_campaign=github_wireshark)
   * [Deutsch](https://hicelltek.com/de/network-signal-guru-alternative-5g/?utm_source=github&utm_medium=repo&utm_campaign=github_wireshark)
