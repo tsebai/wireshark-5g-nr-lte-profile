@@ -1,0 +1,9 @@
+"3GPP Dedicated Only (Hide Idle Paging & MIB/SIB)" !(exported_pdu.prot_name in {"lte_rrc.pcch", "lte_rrc.bcch_bch", "lte_rrc.bcch_dl_sch", "nr-rrc.pcch", "nr-rrc.bcch.bch", "nr-rrc.bcch.dl.sch", "rrc.pcch", "rrc.bcch.bch"})
+"5G NR RRC + 5GS NAS" nr-rrc || nas-5gs
+"5G NSA EN-DC & Handover Reconfigurations" lte-rrc.mobilityControlInfo_element || nr-rrc.reconfigurationWithSync_element || (lte-rrc.rrcConnectionReconfiguration_element && nr-rrc)
+"UE Capabilities & CA / EN-DC Combos" nr-rrc.ueCapabilityInformation_element || nr-rrc.ueCapabilityEnquiry_element || lte-rrc.ueCapabilityInformation_element || lte-rrc.ueCapabilityEnquiry_element
+"NAS Signaling (5GS + EPS)" nas-5gs || nas-eps
+"VoLTE / VoNR IMS SIP" sip
+"RRC & NAS Failures, Rejects & Causes" nr-rrc.scgFailureInformation_element || nr-rrc.rrcReject_element || nr-rrc.rrcReestablishmentRequest_element || lte-rrc.scgFailureInformationNR_r15_element || lte-rrc.rrcConnectionReject_element || lte-rrc.rrcConnectionReestablishmentRequest_element || nas-5gs.mm.5gmm_cause || nas-eps.emm.cause || (sip.Status-Code >= 400)
+"Uplink Only (UE 10.0.0.1 -> Network)" ip.src == 10.0.0.1
+"Downlink Only (Network 10.0.0.2 -> UE)" ip.src == 10.0.0.2
